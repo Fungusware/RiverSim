@@ -8,10 +8,11 @@ This repository holds the downloads and release notes for River Sim. It does not
 - Releases: see the Releases page for the latest version and its notes.
 
 <!-- latest:start -->
-## Latest release: 2026.12.21.1636
+## Latest release: 2026.12.21.1703
 
 Changes since the last release:
 
-- Licence: activation works (set product name after the licensing manager is created); log the real error
-- Website: River Sim is now available
+- Demo locks and demo button update when the licence is confirmed (map generator, build, weather, levels, buy chip)
+- Website: discount code on its own line under the buy buttons
+- Website: discount code at checkout; refunds within 7 days
 <!-- latest:end -->
