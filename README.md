@@ -8,14 +8,13 @@ This repository holds the downloads and release notes for River Sim. It does not
 - Releases: see the Releases page for the latest version and its notes.
 
 <!-- latest:start -->
-## Latest release: 2026.12.23.1627
+## Latest release: 2026.12.31.1934
 
-New in this version:
+Since the last release:
 
-- Real places (experimental) keep much more terrain detail, and areas wider than about 8 km load on a finer 512 grid
-- Real places that are inland are no longer treated as coast
-- Smaller, better proportioned plants on tropical real places
-- Real places are now marked Experimental
-- Every map you load, make or copy now starts paused: press Play when you are ready
-
+- Living coast: waves build, break and splash against rocks and cliffs, and stay calm behind sandbars and headlands. Salt water kills trees, and mangroves grow on sheltered warm shores.
+- New look: photographed rock, earth, grass and sand; clearer water with soft foam; richer cliffs, waterfalls and dams; optional miniature look on a wooden base with a gold distance scale.
+- New maps: a "Mangrove coast" generator preset and a test map with a bit of everything. The generator adds clearings, rocky landmarks and layered cut faces.
+- Easier to use: one Maps window, line, straight and curve tools, height editing for walls, levees and bridges, and a warning before unsaved work is replaced.
+- Fixes: floating flat-bottomed boulders, rain drawn over the menus, black ground after changing map size, turning the view while zoomed in.
 <!-- latest:end -->
